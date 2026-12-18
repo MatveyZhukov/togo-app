@@ -1,3 +1,5 @@
-def add_task(tasks, text):
-    tasks.append({"text": text, "done": False})
-    return tasks
+feature/list
+def list_tasks(tasks):
+    if not tasks:
+        print("Список задач пуст.")
+        return
