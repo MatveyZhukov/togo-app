@@ -20,3 +20,5 @@ def done_task(tasks, index):
     else:
         print(f"Ошибка: задачи с номером {index} не существует.")
     return tasks
+
+        
